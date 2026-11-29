@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-15T10:30:56Z",
+  "generatedAt": "2026-11-29T10:30:32Z",
   "overall": "FAIL",
   "archiveAgeDays": 30,
   "archiveRoot": "C:\\Users\\anmar\\.openclaw\\workspace-archives",
@@ -47,13 +47,13 @@
       "path": "C:\\Users\\anmar\\.openclaw\\workspace-tvflow",
       "status": "PASS",
       "notes": [
-        "archived 1 old file(s)",
+        "no old disposable files needed archiving",
         "skipped 219 tracked file(s)"
       ],
-      "archivedCount": 1,
-      "archivedBytes": 736,
+      "archivedCount": 0,
+      "archivedBytes": 0,
       "skippedTrackedCount": 219,
-      "removedEmptyDirs": 1
+      "removedEmptyDirs": 0
     },
     {
       "name": "workspace-server",
