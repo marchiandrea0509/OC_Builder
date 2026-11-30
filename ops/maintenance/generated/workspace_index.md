@@ -1,5 +1,5 @@
 # Workspace Index
-Generated: 2026-11-29T20:00:27Z
+Generated: 2026-11-30T08:00:28Z
 Compact threshold: 82%
 
 - **workspace**
@@ -42,9 +42,9 @@ Compact threshold: 82%
   - Branch: `master`
   - Origin: `https://github.com/marchiandrea0509/workspace-tvflow.git`
   - Changes: 0
-  - Disk use: 57.37%
+  - Disk use: 57.36%
   - Compacted: no
-  - Note: disk usage 57.37% below threshold
+  - Note: disk usage 57.36% below threshold
 
 - **workspace-server**
   - Kind: `git`
@@ -53,9 +53,9 @@ Compact threshold: 82%
   - Branch: `master`
   - Origin: `https://github.com/marchiandrea0509/workspace-server.git`
   - Changes: 0
-  - Disk use: 57.37%
+  - Disk use: 57.36%
   - Compacted: no
-  - Note: disk usage 57.37% below threshold
+  - Note: disk usage 57.36% below threshold
 
 - **summy**
   - Kind: `git`
@@ -70,9 +70,9 @@ Compact threshold: 82%
   - Branch: `master`
   - Origin: `https://github.com/marchiandrea0509/LLama.git`
   - Changes: 0
-  - Disk use: 57.37%
+  - Disk use: 57.35%
   - Compacted: no
-  - Note: disk usage 57.37% below threshold
+  - Note: disk usage 57.35% below threshold
 
 - **ocbuilder**
   - Kind: `discord-room`

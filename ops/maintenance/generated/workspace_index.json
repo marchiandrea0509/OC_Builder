@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:00:27Z",
+  "generatedAt": "2026-11-30T08:00:28Z",
   "overall": "FAIL",
   "compactThresholdPercent": 82.0,
   "discordRoomContextMessageThreshold": 500,
@@ -55,13 +55,13 @@
       "path": "C:\\Users\\anmar\\.openclaw\\workspace-tvflow",
       "status": "PASS",
       "notes": [
-        "disk usage 57.37% below threshold"
+        "disk usage 57.36% below threshold"
       ],
       "compacted": false,
       "branch": "master",
       "origin": "https://github.com/marchiandrea0509/workspace-tvflow.git",
       "changeCount": 0,
-      "diskUsagePercent": 57.37
+      "diskUsagePercent": 57.36
     },
     {
       "name": "workspace-server",
@@ -69,13 +69,13 @@
       "path": "C:\\Users\\anmar\\.openclaw\\workspace-server",
       "status": "PASS",
       "notes": [
-        "disk usage 57.37% below threshold"
+        "disk usage 57.36% below threshold"
       ],
       "compacted": false,
       "branch": "master",
       "origin": "https://github.com/marchiandrea0509/workspace-server.git",
       "changeCount": 0,
-      "diskUsagePercent": 57.37
+      "diskUsagePercent": 57.36
     },
     {
       "name": "summy",
@@ -92,13 +92,13 @@
       "path": "C:\\Users\\anmar\\.openclaw\\workspace-llama",
       "status": "PASS",
       "notes": [
-        "disk usage 57.37% below threshold"
+        "disk usage 57.35% below threshold"
       ],
       "compacted": false,
       "branch": "master",
       "origin": "https://github.com/marchiandrea0509/LLama.git",
       "changeCount": 0,
-      "diskUsagePercent": 57.37
+      "diskUsagePercent": 57.35
     },
     {
       "name": "ocbuilder",
