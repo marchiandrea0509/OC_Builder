@@ -1,5 +1,5 @@
 # Workspace Archive Cleanup
-Generated: 2026-12-20T10:30:41Z
+Generated: 2026-12-27T10:30:36Z
 Archive age threshold: 30 days
 
 - **workspace**
@@ -31,10 +31,10 @@ Archive age threshold: 30 days
 - **workspace-tvflow**
   - Path: `C:\Users\anmar\.openclaw\workspace-tvflow`
   - Status: PASS
-  - Archived: 1 files / 736B
+  - Archived: 0 files / 0B
   - Skipped tracked: 219
-  - Removed empty dirs: 1
-  - Note: archived 1 old file(s)
+  - Removed empty dirs: 0
+  - Note: no old disposable files needed archiving
   - Note: skipped 219 tracked file(s)
 
 - **workspace-server**
